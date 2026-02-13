@@ -13,7 +13,6 @@
 ## Требования
 
 - Docker и Docker Compose
-- (Опционально) NVIDIA GPU для ускорения Ollama
 
 ## Быстрый старт
 
@@ -21,8 +20,8 @@
 
 ```bash
 # Клонируйте репозиторий
-git clone <repository-url>
-cd laravel-qdrant-project
+git clone git@github.com:evyuritsin/text-embeddings-project.git
+cd text-embeddings-project
 
 # Запустите контейнеры
 docker-compose up -d --build
